@@ -1,0 +1,6 @@
+{
+  "name": "Task Tracker",
+  "description": "A powerful full-stack task tracker and productivity dashboard featuring Kanban board, list, calendar views, analytics, and intelligent AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

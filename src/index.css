@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* High-contrast and ultra-readable overrides for Light Mode */
+:root:not(.dark),
+html:not(.dark),
+body:not(.dark) {
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #e2e8f0;
+  --color-slate-150: #cbd5e1;
+  --color-slate-200: #94a3b8;
+  --color-slate-300: #64748b;
+  --color-slate-400: #475569; /* Deeper slate for text-slate-400 visibility */
+  --color-slate-500: #334155; /* Higher contrast slate-500 text */
+  --color-slate-600: #1e293b; /* Dark, crisp slate-600 text */
+  --color-slate-700: #0f172a;
+  --color-slate-800: #020617;
+  --color-indigo-50: #e0e7ff;
+  --color-emerald-50: #d1fae5;
+  --color-rose-50: #ffe4e6;
+  --color-amber-50: #fef3c7;
+}
+
+/* Explicit class rules to guarantee absolute readability under any circumstance */
+html:not(.dark) .text-slate-300 {
+  color: #64748b !important; /* solid, highly visible slate-500 */
+}
+html:not(.dark) .text-slate-400 {
+  color: #475569 !important; /* crisp slate-600 */
+}
+html:not(.dark) .text-slate-500 {
+  color: #334155 !important; /* high contrast slate-700 */
+}
+html:not(.dark) .text-slate-600 {
+  color: #1e293b !important; /* deep slate-800 */
+}
+html:not(.dark) .text-slate-700 {
+  color: #0f172a !important; /* extremely rich text */
+}
+
+/* Make borders crisp and visually distinct */
+html:not(.dark) .border-slate-100 {
+  border-color: #cbd5e1 !important; /* slate-300 */
+}
+html:not(.dark) .border-slate-150 {
+  border-color: #cbd5e1 !important; /* slate-300 */
+}
+html:not(.dark) .border-slate-200 {
+  border-color: #94a3b8 !important; /* slate-400 */
+}
+html:not(.dark) .border-slate-300 {
+  border-color: #64748b !important; /* slate-500 */
+}
+
+/* Enhance form input contrast and visibility */
+html:not(.dark) input,
+html:not(.dark) textarea,
+html:not(.dark) select {
+  border-color: #94a3b8 !important; /* slate-400 border */
+  color: #0f172a !important; /* near-black text */
+  background-color: #ffffff !important;
+}
+
+html:not(.dark) input:focus,
+html:not(.dark) textarea:focus,
+html:not(.dark) select:focus {
+  border-color: #4f46e5 !important; /* Indigo focus */
+  outline: 2px solid rgba(79, 70, 229, 0.2) !important;
+}
+
+html:not(.dark) ::placeholder {
+  color: #64748b !important; /* slate-500 placeholder */
+  opacity: 1 !important;
+}
+
+/* Badges with rich readable text and background pairings */
+html:not(.dark) .bg-indigo-50 {
+  background-color: #e0e7ff !important;
+  color: #1e1b4b !important; /* deep indigo */
+}
+html:not(.dark) .bg-emerald-50 {
+  background-color: #d1fae5 !important;
+  color: #064e3b !important; /* deep emerald */
+}
+html:not(.dark) .bg-rose-50 {
+  background-color: #ffe4e6 !important;
+  color: #5c0f16 !important; /* deep rose */
+}
+html:not(.dark) .bg-amber-50 {
+  background-color: #fef3c7 !important;
+  color: #78350f !important; /* deep amber */
+}
+
+/* Table headers and divisions */
+html:not(.dark) thead {
+  background-color: #f1f5f9 !important; /* slate-100 */
+}
+html:not(.dark) th {
+  color: #1e293b !important; /* deep slate-800 text for headers */
+  font-weight: 700 !important;
+}
+html:not(.dark) td {
+  color: #334155 !important; /* slate-700 text for cells */
+}
+html:not(.dark) tr {
+  border-color: #e2e8f0 !important;
+}
+
+/* Calendar dividers and labels */
+html:not(.dark) .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #cbd5e1 !important;
+}
+html:not(.dark) .divide-y > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e2e8f0 !important;
+}
+html:not(.dark) .divide-x > :not([hidden]) ~ :not([hidden]) {
+  border-color: #cbd5e1 !important;
+}
+
+/* Custom shadow improvements for cards */
+html:not(.dark) .shadow-sm {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1) !important;
+}
+html:not(.dark) .shadow-2xs {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+html:not(.dark) .shadow-xl {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+}
